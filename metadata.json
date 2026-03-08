@@ -1,0 +1,7 @@
+{
+  "name": "Appakase're (PEMERSATU)",
+  "description": "Dashboard pendidikan terintegrasi untuk SD INPRES PANGKABINANGA KAB. GOWA, mencakup profil guru, presensi barcode, administrasi siswa, dan rekap nilai.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
